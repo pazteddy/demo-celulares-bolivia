@@ -18,3 +18,5 @@ Prompt inicial:
 > Lee docs/especificacion.md y propón un plan para implementarla con tests. No escribas código todavía.
 
 Si no usas Git: descarga la carpeta desde Drive, descomprímela y ejecuta los mismos comandos.
+
+https://gist.github.com/pazteddy/6853173cde6cc34a945c89fb4b9e48b5
